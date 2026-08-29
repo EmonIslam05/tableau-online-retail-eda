@@ -1,0 +1,12 @@
+TABLEAU WORKBOOK PLACEHOLDER
+
+Replace this file with the actual Tableau packaged workbook after completing the analysis.
+
+Recommended filename:
+Online_Retail_EDA.twbx
+
+Recommended dashboards:
+1. Executive Overview
+2. Product Performance
+3. Customer & Geography
+4. Returns & Data Quality

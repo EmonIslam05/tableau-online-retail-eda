@@ -1,2 +1,12 @@
-# tableau-online-retail-eda
-Exploratory analysis of the UCI Online Retail II dataset using Tableau to identify sales trends, product performance, customer behaviour, geographic patterns, and business insights.
+# Tableau Dashboard Screenshots
+
+Place exported PNG screenshots of your Tableau dashboards in this folder.
+
+Recommended files:
+
+- executive_overview.png
+- product_performance.png
+- customer_geography.png
+- returns_data_quality.png
+
+Do not create fake screenshots. Export these images from the completed Tableau workbook.

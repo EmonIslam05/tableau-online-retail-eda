@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Tableau temporary files
+*.tmp
+*.temp
+
+# Editor files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Optional: keep large raw dataset out of Git history
+# data/*.xlsx
