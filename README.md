@@ -9,4 +9,4 @@ Recommended files:
 - customer_geography.png
 - returns_data_quality.png
 
-Do not create fake screenshots. Export these images from the completed Tableau workbook.
+
